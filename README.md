@@ -1,6 +1,6 @@
-<div align="center">
+<p align="center">
   <img src="./egghead-crew.svg" alt="Straw Hat Crew on Egghead Island" width="100%" />
-</div>
+</p>
 
 <div align="center">
   <img src="./profile-dashboard.svg" alt="Andrew J Engineering Summary" width="100%" />
