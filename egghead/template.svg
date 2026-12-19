@@ -1,0 +1,521 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1004 554" width="100%" role="img" aria-label="Straw Hat Crew on Egghead Island — Refined Motion Banner">
+  <defs>
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="1004" height="554" rx="16" ry="16"/>
+    </clipPath>
+    <clipPath id="sky-mask">
+      <rect x="16" y="0" width="400" height="8"/>
+      <rect x="584" y="0" width="192" height="8"/>
+      <rect x="824" y="0" width="160" height="8"/>
+      <rect x="40" y="8" width="352" height="8"/>
+      <rect x="616" y="8" width="144" height="8"/>
+      <rect x="832" y="8" width="32" height="8"/>
+      <rect x="888" y="8" width="8" height="8"/>
+      <rect x="920" y="8" width="48" height="8"/>
+      <rect x="0" y="16" width="16" height="8"/>
+      <rect x="40" y="16" width="24" height="8"/>
+      <rect x="144" y="16" width="32" height="8"/>
+      <rect x="208" y="16" width="40" height="8"/>
+      <rect x="280" y="16" width="88" height="8"/>
+      <rect x="632" y="16" width="16" height="8"/>
+      <rect x="672" y="16" width="64" height="8"/>
+      <rect x="840" y="16" width="24" height="8"/>
+      <rect x="920" y="16" width="48" height="8"/>
+      <rect x="992" y="16" width="8" height="8"/>
+      <rect x="0" y="24" width="16" height="8"/>
+      <rect x="40" y="24" width="16" height="8"/>
+      <rect x="152" y="24" width="24" height="8"/>
+      <rect x="208" y="24" width="40" height="8"/>
+      <rect x="280" y="24" width="88" height="8"/>
+      <rect x="640" y="24" width="8" height="8"/>
+      <rect x="672" y="24" width="48" height="8"/>
+      <rect x="848" y="24" width="16" height="8"/>
+      <rect x="920" y="24" width="48" height="8"/>
+      <rect x="992" y="24" width="8" height="8"/>
+      <rect x="0" y="32" width="32" height="8"/>
+      <rect x="208" y="32" width="40" height="8"/>
+      <rect x="280" y="32" width="88" height="8"/>
+      <rect x="640" y="32" width="8" height="8"/>
+      <rect x="672" y="32" width="48" height="8"/>
+      <rect x="856" y="32" width="32" height="8"/>
+      <rect x="936" y="32" width="64" height="8"/>
+      <rect x="0" y="40" width="16" height="8"/>
+      <rect x="200" y="40" width="56" height="8"/>
+      <rect x="304" y="40" width="64" height="8"/>
+      <rect x="640" y="40" width="80" height="8"/>
+      <rect x="856" y="40" width="56" height="8"/>
+      <rect x="936" y="40" width="40" height="8"/>
+      <rect x="0" y="48" width="8" height="8"/>
+      <rect x="224" y="48" width="56" height="8"/>
+      <rect x="304" y="48" width="64" height="8"/>
+      <rect x="640" y="48" width="80" height="8"/>
+      <rect x="856" y="48" width="56" height="8"/>
+      <rect x="936" y="48" width="32" height="8"/>
+      <rect x="232" y="56" width="48" height="8"/>
+      <rect x="304" y="56" width="24" height="8"/>
+      <rect x="352" y="56" width="24" height="8"/>
+      <rect x="632" y="56" width="88" height="8"/>
+      <rect x="856" y="56" width="8" height="8"/>
+      <rect x="896" y="56" width="32" height="8"/>
+      <rect x="256" y="64" width="24" height="8"/>
+      <rect x="304" y="64" width="24" height="8"/>
+      <rect x="352" y="64" width="40" height="8"/>
+      <rect x="616" y="64" width="72" height="8"/>
+      <rect x="712" y="64" width="16" height="8"/>
+      <rect x="848" y="64" width="16" height="8"/>
+      <rect x="896" y="64" width="24" height="8"/>
+      <rect x="264" y="72" width="64" height="8"/>
+      <rect x="352" y="72" width="32" height="8"/>
+      <rect x="648" y="72" width="40" height="8"/>
+      <rect x="712" y="72" width="152" height="8"/>
+      <rect x="264" y="80" width="80" height="8"/>
+      <rect x="664" y="80" width="24" height="8"/>
+      <rect x="712" y="80" width="16" height="8"/>
+      <rect x="848" y="80" width="16" height="8"/>
+      <rect x="272" y="88" width="48" height="8"/>
+      <rect x="688" y="88" width="40" height="8"/>
+      <rect x="848" y="88" width="16" height="8"/>
+      <rect x="272" y="96" width="32" height="8"/>
+      <rect x="696" y="96" width="32" height="8"/>
+      <rect x="0" y="104" width="16" height="8"/>
+      <rect x="40" y="104" width="88" height="8"/>
+      <rect x="152" y="104" width="8" height="8"/>
+      <rect x="272" y="104" width="24" height="8"/>
+      <rect x="704" y="104" width="32" height="8"/>
+      <rect x="840" y="104" width="8" height="8"/>
+      <rect x="0" y="112" width="16" height="8"/>
+      <rect x="40" y="112" width="88" height="8"/>
+      <rect x="152" y="112" width="8" height="8"/>
+      <rect x="264" y="112" width="24" height="8"/>
+      <rect x="712" y="112" width="24" height="8"/>
+      <rect x="840" y="112" width="8" height="8"/>
+      <rect x="0" y="120" width="16" height="8"/>
+      <rect x="40" y="120" width="120" height="8"/>
+      <rect x="264" y="120" width="16" height="8"/>
+      <rect x="728" y="120" width="16" height="8"/>
+      <rect x="832" y="120" width="16" height="8"/>
+      <rect x="40" y="128" width="128" height="8"/>
+      <rect x="248" y="128" width="16" height="8"/>
+      <rect x="736" y="128" width="232" height="8"/>
+      <rect x="56" y="136" width="88" height="8"/>
+      <rect x="176" y="136" width="80" height="8"/>
+      <rect x="744" y="136" width="152" height="8"/>
+      <rect x="936" y="136" width="16" height="8"/>
+      <rect x="120" y="144" width="24" height="8"/>
+      <rect x="176" y="144" width="72" height="8"/>
+      <rect x="752" y="144" width="128" height="8"/>
+      <rect x="128" y="152" width="8" height="8"/>
+      <rect x="176" y="152" width="72" height="8"/>
+      <rect x="752" y="152" width="128" height="8"/>
+      <rect x="192" y="160" width="48" height="8"/>
+      <rect x="760" y="160" width="112" height="8"/>
+      <rect x="160" y="168" width="8" height="8"/>
+      <rect x="192" y="168" width="40" height="8"/>
+      <rect x="768" y="168" width="40" height="8"/>
+      <rect x="832" y="168" width="32" height="8"/>
+      <rect x="144" y="176" width="24" height="8"/>
+      <rect x="192" y="176" width="40" height="8"/>
+      <rect x="768" y="176" width="40" height="8"/>
+      <rect x="832" y="176" width="32" height="8"/>
+      <rect x="144" y="184" width="88" height="8"/>
+      <rect x="776" y="184" width="32" height="8"/>
+      <rect x="832" y="184" width="24" height="8"/>
+      <rect x="144" y="192" width="80" height="8"/>
+      <rect x="776" y="192" width="80" height="8"/>
+      <rect x="144" y="200" width="72" height="8"/>
+      <rect x="784" y="200" width="72" height="8"/>
+    </clipPath>
+    <clipPath id="floor-clip">
+      <rect x="0" y="514" width="1004" height="40"/>
+    </clipPath>
+
+    <radialGradient id="dome-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#c4b5fd" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="edge-vignette" cx="50%" cy="48%" r="64%">
+      <stop offset="66%" stop-color="#091322" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#060d18" stop-opacity="0.32"/>
+    </radialGradient>
+    <linearGradient id="rim-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="grid-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="floor-shadow-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#04131c" stop-opacity="0.68"/>
+      <stop offset="65%" stop-color="#072130" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#072130" stop-opacity="0"/>
+    </radialGradient>
+
+    <g id="px-cloud" shape-rendering="crispEdges">
+      <rect x="14" y="0" width="44" height="5" fill="#ffffff" fill-opacity="0.46"/>
+      <rect x="5" y="5" width="68" height="5" fill="#e0f2fe" fill-opacity="0.56"/>
+      <rect x="0" y="10" width="82" height="9" fill="#bae6fd" fill-opacity="0.42"/>
+      <rect x="10" y="19" width="62" height="5" fill="#7dd3fc" fill-opacity="0.30"/>
+    </g>
+    <g id="px-drone" shape-rendering="crispEdges">
+      <rect x="5" y="0" width="14" height="5" fill="#f8fafc"/>
+      <rect x="0" y="5" width="24" height="5" fill="#38bdf8"/>
+      <rect x="10" y="5" width="9" height="5" fill="#e0f2fe"/>
+      <rect x="5" y="10" width="14" height="5" fill="#1e293b"/>
+      <rect x="-10" y="5" width="10" height="5" fill="#7dd3fc" fill-opacity="0.45"/>
+    </g>
+    <g id="sparkle" shape-rendering="crispEdges">
+      <rect x="5" y="0" width="4" height="14" fill="#ffffff"/>
+      <rect x="0" y="5" width="14" height="4" fill="#ffffff"/>
+      <rect x="5" y="5" width="4" height="4" fill="#bae6fd"/>
+    </g>
+    <g id="luffy-alert" shape-rendering="crispEdges">
+      <rect x="0" y="0" width="6" height="14" fill="#fde047" stroke="#0f172a" stroke-width="1"/>
+      <rect x="0" y="17" width="6" height="6" fill="#fde047" stroke="#0f172a" stroke-width="1"/>
+      <rect x="-10" y="4" width="4" height="4" fill="#ffffff"/>
+      <rect x="12" y="2" width="4" height="4" fill="#ffffff"/>
+    </g>
+
+    <style>
+      .crisp { shape-rendering: crispEdges; }
+
+      @keyframes drift-slow {
+        0%   { transform: translateX(-110px); }
+        100% { transform: translateX(1080px); }
+      }
+      @keyframes drift-mid {
+        0%   { transform: translateX(-140px); }
+        100% { transform: translateX(1100px); }
+      }
+      @keyframes drone-fly {
+        0%   { transform: translateX(-40px) translateY(0px); }
+        50%  { transform: translateX(520px) translateY(-4px); }
+        100% { transform: translateX(1080px) translateY(0px); }
+      }
+
+      @keyframes twinkle    { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.20; } }
+      @keyframes aura-pulse { 0%, 100% { opacity: 0.30; } 50% { opacity: 0.62; } }
+      @keyframes grid-scan  { 0% { transform: translateX(-300px); } 100% { transform: translateX(1080px); } }
+
+      .cloud-1    { animation: drift-slow 46s linear -12s infinite; }
+      .cloud-2    { animation: drift-mid 36s linear -22s infinite; }
+      .drone-1    { animation: drone-fly 18s linear -5s infinite; }
+      .dome-glow  { animation: aura-pulse 5.2s ease-in-out infinite; }
+      .twinkle-a  { animation: twinkle 3.6s ease-in-out infinite; }
+      .twinkle-b  { animation: twinkle 4.8s ease-in-out -1.8s infinite; }
+      .scan-bar   { animation: grid-scan 7.6s linear infinite; }
+
+      /* Frame-by-frame: every pose is drawn on the pixel grid and shown with steps(), never tweened. */
+      .px          { image-rendering: pixelated; }
+      @keyframes luffy-frames {
+        0.000% { transform: translateX(-0px); }
+        1.754% { transform: translateX(-0px); }
+        3.509% { transform: translateX(-0px); }
+        5.263% { transform: translateX(-0px); }
+        7.018% { transform: translateX(-0px); }
+        8.772% { transform: translateX(-0px); }
+        10.526% { transform: translateX(-0px); }
+        12.281% { transform: translateX(-0px); }
+        14.035% { transform: translateX(-0px); }
+        15.789% { transform: translateX(-0px); }
+        17.544% { transform: translateX(-0px); }
+        19.298% { transform: translateX(-0px); }
+        21.053% { transform: translateX(-0px); }
+        22.807% { transform: translateX(-0px); }
+        24.561% { transform: translateX(-0px); }
+        26.316% { transform: translateX(-0px); }
+        28.070% { transform: translateX(-0px); }
+        29.825% { transform: translateX(-0px); }
+        31.579% { transform: translateX(-0px); }
+        33.333% { transform: translateX(-0px); }
+        35.088% { transform: translateX(-0px); }
+        36.842% { transform: translateX(-0px); }
+        38.596% { transform: translateX(-0px); }
+        40.351% { transform: translateX(-0px); }
+        42.105% { transform: translateX(-0px); }
+        43.860% { transform: translateX(-0px); }
+        45.614% { transform: translateX(-0px); }
+        47.368% { transform: translateX(-0px); }
+        49.123% { transform: translateX(-0px); }
+        50.877% { transform: translateX(-0px); }
+        52.632% { transform: translateX(-176px); }
+        54.386% { transform: translateX(-176px); }
+        56.140% { transform: translateX(-352px); }
+        57.895% { transform: translateX(-528px); }
+        59.649% { transform: translateX(-528px); }
+        61.404% { transform: translateX(-704px); }
+        63.158% { transform: translateX(-880px); }
+        64.912% { transform: translateX(-1056px); }
+        66.667% { transform: translateX(-1232px); }
+        68.421% { transform: translateX(-1408px); }
+        70.175% { transform: translateX(-1584px); }
+        71.930% { transform: translateX(-1760px); }
+        73.684% { transform: translateX(-1936px); }
+        75.439% { transform: translateX(-2112px); }
+        77.193% { transform: translateX(-2288px); }
+        78.947% { transform: translateX(-2464px); }
+        80.702% { transform: translateX(-2640px); }
+        82.456% { transform: translateX(-2816px); }
+        84.211% { transform: translateX(-2992px); }
+        85.965% { transform: translateX(-3168px); }
+        87.719% { transform: translateX(-3344px); }
+        89.474% { transform: translateX(-3520px); }
+        91.228% { transform: translateX(-3520px); }
+        92.982% { transform: translateX(-3696px); }
+        94.737% { transform: translateX(-3872px); }
+        96.491% { transform: translateX(-4048px); }
+        98.246% { transform: translateX(-4048px); }
+        100% { transform: translateX(-0px); }
+      }
+      .luffy-run   { animation: luffy-frames 4.7500s steps(1, end) infinite; }
+      @keyframes palm-sway {
+        0.000% { transform: translateX(-354px); }
+        1.852% { transform: translateX(-531px); }
+        3.704% { transform: translateX(-531px); }
+        5.556% { transform: translateX(-354px); }
+        7.407% { transform: translateX(-531px); }
+        9.259% { transform: translateX(-531px); }
+        11.111% { transform: translateX(-531px); }
+        12.963% { transform: translateX(-531px); }
+        14.815% { transform: translateX(-354px); }
+        16.667% { transform: translateX(-177px); }
+        18.519% { transform: translateX(-0px); }
+        20.370% { transform: translateX(-177px); }
+        22.222% { transform: translateX(-354px); }
+        24.074% { transform: translateX(-354px); }
+        25.926% { transform: translateX(-354px); }
+        27.778% { transform: translateX(-354px); }
+        29.630% { transform: translateX(-531px); }
+        31.481% { transform: translateX(-708px); }
+        33.333% { transform: translateX(-708px); }
+        35.185% { transform: translateX(-531px); }
+        37.037% { transform: translateX(-354px); }
+        38.889% { transform: translateX(-177px); }
+        40.741% { transform: translateX(-354px); }
+        42.593% { transform: translateX(-354px); }
+        44.444% { transform: translateX(-177px); }
+        46.296% { transform: translateX(-177px); }
+        48.148% { transform: translateX(-0px); }
+        50.000% { transform: translateX(-177px); }
+        51.852% { transform: translateX(-0px); }
+        53.704% { transform: translateX(-177px); }
+        55.556% { transform: translateX(-177px); }
+        57.407% { transform: translateX(-354px); }
+        59.259% { transform: translateX(-354px); }
+        61.111% { transform: translateX(-177px); }
+        62.963% { transform: translateX(-354px); }
+        64.815% { transform: translateX(-531px); }
+        66.667% { transform: translateX(-708px); }
+        68.519% { transform: translateX(-708px); }
+        70.370% { transform: translateX(-531px); }
+        72.222% { transform: translateX(-354px); }
+        74.074% { transform: translateX(-354px); }
+        75.926% { transform: translateX(-354px); }
+        77.778% { transform: translateX(-354px); }
+        79.630% { transform: translateX(-177px); }
+        81.481% { transform: translateX(-0px); }
+        83.333% { transform: translateX(-177px); }
+        85.185% { transform: translateX(-354px); }
+        87.037% { transform: translateX(-531px); }
+        88.889% { transform: translateX(-531px); }
+        90.741% { transform: translateX(-531px); }
+        92.593% { transform: translateX(-531px); }
+        94.444% { transform: translateX(-354px); }
+        96.296% { transform: translateX(-531px); }
+        98.148% { transform: translateX(-531px); }
+        100% { transform: translateX(-354px); }
+      }
+      .palm-l      { animation: palm-sway 10.80s steps(1, end) infinite; }
+      .palm-r      { animation: palm-sway 10.80s steps(1, end) -4.91s infinite; }
+      @keyframes zoro-slash {
+        0.000% { transform: translateX(-0px); }
+        1.099% { transform: translateX(-0px); }
+        2.198% { transform: translateX(-0px); }
+        3.297% { transform: translateX(-0px); }
+        4.396% { transform: translateX(-0px); }
+        5.495% { transform: translateX(-0px); }
+        6.593% { transform: translateX(-0px); }
+        7.692% { transform: translateX(-0px); }
+        8.791% { transform: translateX(-0px); }
+        9.890% { transform: translateX(-0px); }
+        10.989% { transform: translateX(-0px); }
+        12.088% { transform: translateX(-0px); }
+        13.187% { transform: translateX(-0px); }
+        14.286% { transform: translateX(-0px); }
+        15.385% { transform: translateX(-0px); }
+        16.484% { transform: translateX(-0px); }
+        17.582% { transform: translateX(-0px); }
+        18.681% { transform: translateX(-0px); }
+        19.780% { transform: translateX(-0px); }
+        20.879% { transform: translateX(-0px); }
+        21.978% { transform: translateX(-0px); }
+        23.077% { transform: translateX(-0px); }
+        24.176% { transform: translateX(-0px); }
+        25.275% { transform: translateX(-0px); }
+        26.374% { transform: translateX(-0px); }
+        27.473% { transform: translateX(-0px); }
+        28.571% { transform: translateX(-0px); }
+        29.670% { transform: translateX(-0px); }
+        30.769% { transform: translateX(-0px); }
+        31.868% { transform: translateX(-0px); }
+        32.967% { transform: translateX(-0px); }
+        34.066% { transform: translateX(-0px); }
+        35.165% { transform: translateX(-0px); }
+        36.264% { transform: translateX(-0px); }
+        37.363% { transform: translateX(-0px); }
+        38.462% { transform: translateX(-0px); }
+        39.560% { transform: translateX(-148px); }
+        40.659% { transform: translateX(-296px); }
+        41.758% { transform: translateX(-444px); }
+        42.857% { transform: translateX(-592px); }
+        43.956% { transform: translateX(-740px); }
+        45.055% { transform: translateX(-888px); }
+        46.154% { transform: translateX(-1036px); }
+        47.253% { transform: translateX(-1184px); }
+        48.352% { transform: translateX(-1332px); }
+        49.451% { transform: translateX(-1480px); }
+        50.549% { transform: translateX(-1628px); }
+        51.648% { transform: translateX(-1776px); }
+        52.747% { transform: translateX(-1776px); }
+        53.846% { transform: translateX(-1776px); }
+        54.945% { transform: translateX(-1776px); }
+        56.044% { transform: translateX(-1924px); }
+        57.143% { transform: translateX(-2072px); }
+        58.242% { transform: translateX(-2220px); }
+        59.341% { transform: translateX(-2368px); }
+        60.440% { transform: translateX(-2516px); }
+        61.538% { transform: translateX(-2664px); }
+        62.637% { transform: translateX(-2812px); }
+        63.736% { transform: translateX(-2960px); }
+        64.835% { transform: translateX(-3108px); }
+        65.934% { transform: translateX(-3256px); }
+        67.033% { transform: translateX(-3404px); }
+        68.132% { transform: translateX(-3256px); }
+        69.231% { transform: translateX(-3108px); }
+        70.330% { transform: translateX(-3552px); }
+        71.429% { transform: translateX(-3700px); }
+        72.527% { transform: translateX(-3848px); }
+        73.626% { transform: translateX(-3996px); }
+        74.725% { transform: translateX(-4144px); }
+        75.824% { transform: translateX(-4292px); }
+        76.923% { transform: translateX(-4292px); }
+        78.022% { transform: translateX(-4440px); }
+        79.121% { transform: translateX(-4588px); }
+        80.220% { transform: translateX(-4736px); }
+        81.319% { transform: translateX(-4884px); }
+        82.418% { transform: translateX(-4884px); }
+        83.516% { transform: translateX(-5032px); }
+        84.615% { transform: translateX(-5180px); }
+        85.714% { transform: translateX(-5328px); }
+        86.813% { transform: translateX(-2220px); }
+        87.912% { transform: translateX(-5476px); }
+        89.011% { transform: translateX(-5624px); }
+        90.110% { transform: translateX(-5772px); }
+        91.209% { transform: translateX(-5920px); }
+        92.308% { transform: translateX(-6068px); }
+        93.407% { transform: translateX(-888px); }
+        94.505% { transform: translateX(-6216px); }
+        95.604% { transform: translateX(-444px); }
+        96.703% { transform: translateX(-296px); }
+        97.802% { transform: translateX(-148px); }
+        98.901% { transform: translateX(-0px); }
+        100% { transform: translateX(-0px); }
+      }
+      .zoro-run    { animation: zoro-slash 7.583s steps(1, end) -3s infinite; }
+      @keyframes shim  { 0% { opacity: 1; } 25%, 100% { opacity: 0; } }
+      .shim        { opacity: 0; animation: shim 1s steps(1, end) infinite; }
+      .shim-1      { animation-delay: -0.75s; }
+      .shim-2      { animation-delay: -0.5s; }
+      .shim-3      { animation-delay: -0.25s; }
+      @keyframes neon-flicker {
+        0%, 70%, 72%, 76%, 100% { opacity: 0; }
+        70.5%, 73%              { opacity: 1; }
+      }
+      .neon        { opacity: 0; animation: neon-flicker 5s steps(1, end) infinite; }
+      .neon-1      { animation-duration: 6.2s; animation-delay: -2.1s; }
+      .neon-2      { animation-duration: 4.4s; animation-delay: -3.3s; }
+      .neon-3      { animation-duration: 7.1s; animation-delay: -0.8s; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .cloud-1, .cloud-2, .drone-1,
+        .luffy-run, .palm-l, .palm-r, .shim, .neon, .zoro-run, .fk-t, .fk-al, .fk-ar, .fk-l1, .fk-l2,
+        .dome-glow, .twinkle-a, .twinkle-b, .scan-bar { animation: none !important; }
+      }
+    @keyframes fk-t { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 4px); } 12.5% { transform: translate(-4px, 0px); } 18.75% { transform: translate(0px, 4px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 4px); } 37.5% { transform: translate(4px, 0px); } 43.75% { transform: translate(0px, 4px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(-4px, -8px); } 68.75% { transform: translate(0px, 0px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(4px, 0px); } 87.5% { transform: translate(4px, -8px); } 93.75% { transform: translate(0px, 0px); } }
+@keyframes fk-al { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 0px); } 12.5% { transform: translate(-4px, -8px); } 18.75% { transform: translate(0px, 0px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 4px); } 37.5% { transform: translate(4px, 0px); } 43.75% { transform: translate(0px, 4px); } 50% { transform: translate(0px, -16px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(-4px, -16px); } 68.75% { transform: translate(0px, 0px); } 75% { transform: translate(0px, -16px); } 81.25% { transform: translate(4px, 0px); } 87.5% { transform: translate(4px, -16px); } 93.75% { transform: translate(0px, 0px); } }
+@keyframes fk-ar { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 4px); } 12.5% { transform: translate(-4px, 0px); } 18.75% { transform: translate(0px, 4px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 0px); } 37.5% { transform: translate(4px, -8px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, -8px); } 62.5% { transform: translate(-4px, -8px); } 68.75% { transform: translate(0px, -8px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(4px, -8px); } 87.5% { transform: translate(4px, -8px); } 93.75% { transform: translate(0px, -8px); } }
+@keyframes fk-l1 { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(0px, -8px); } 12.5% { transform: translate(0px, 0px); } 18.75% { transform: translate(0px, 0px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(0px, 0px); } 37.5% { transform: translate(0px, 0px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(0px, -8px); } 68.75% { transform: translate(-4px, 0px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(-4px, 0px); } 87.5% { transform: translate(0px, -8px); } 93.75% { transform: translate(-4px, 0px); } }
+@keyframes fk-l2 { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(0px, 0px); } 12.5% { transform: translate(0px, 0px); } 18.75% { transform: translate(0px, -8px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(0px, -8px); } 37.5% { transform: translate(0px, 0px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, 0px); } 56.25% { transform: translate(4px, -8px); } 62.5% { transform: translate(0px, 0px); } 68.75% { transform: translate(4px, -8px); } 75% { transform: translate(0px, 0px); } 81.25% { transform: translate(4px, -8px); } 87.5% { transform: translate(0px, 0px); } 93.75% { transform: translate(4px, -8px); } }
+.fk-t { animation: fk-t 4s step-end infinite; }
+.fk-al { animation: fk-al 4s step-end infinite; }
+.fk-ar { animation: fk-ar 4s step-end infinite; }
+.fk-l1 { animation: fk-l1 4s step-end infinite; }
+.fk-l2 { animation: fk-l2 4s step-end infinite; }
+</style>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <image href="background.jpg" x="0" y="0" width="1004" height="554" preserveAspectRatio="none"/>
+
+    <g clip-path="url(#sky-mask)" class="crisp">
+      <g class="cloud-1"><use href="#px-cloud" x="0" y="28"/></g>
+      <g class="cloud-2"><use href="#px-cloud" x="0" y="88"/></g>
+      <g class="drone-1"><use href="#px-drone" x="0" y="58"/></g>
+    </g>
+
+    <ellipse cx="502" cy="128" rx="185" ry="90" fill="url(#dome-aura)" class="dome-glow"/>
+    <g class="twinkle-a crisp">
+      <use href="#sparkle" x="96" y="34"/>
+      <use href="#sparkle" x="862" y="42"/>
+    </g>
+    <g class="twinkle-b crisp">
+      <use href="#sparkle" x="218" y="82"/>
+      <use href="#sparkle" x="766" y="76"/>
+    </g>
+    <image class="px" href="characters/brook.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/robin.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/usopp.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/sanji.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/nami.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/jinbe.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/chopper.png" x="0" y="0" width="1004" height="554"/>
+
+    <!-- Palms: 5 lean frames played in a noise-like order (crown leans up to 6px, trunk bends in 2px steps) -->
+    <svg x="-4" y="140" width="177" height="130" viewBox="0 0 177 130" overflow="hidden"><image class="px palm-l" href="fx/palm-left.png" width="885" height="130"/></svg>
+    <svg x="835" y="140" width="177" height="130" viewBox="0 0 177 130" overflow="hidden"><image class="px palm-r" href="fx/palm-right.png" width="885" height="130"/></svg>
+
+    <!-- Water shimmer (4 frames) and neon flicker, behind Luffy -->
+    <g class="crisp"><g class="shim shim-0"><rect x="544" y="448" width="8" height="2" fill="#99cddd"/><rect x="588" y="460" width="4" height="2" fill="#a5bedd"/><rect x="572" y="456" width="8" height="2" fill="#bec8ec"/><rect x="516" y="432" width="4" height="2" fill="#b5f0f4"/><rect x="572" y="448" width="8" height="2" fill="#adbdde"/><rect x="944" y="456" width="4" height="2" fill="#99b4c9"/><rect x="676" y="460" width="8" height="2" fill="#aac2de"/><rect x="508" y="424" width="4" height="2" fill="#addded"/><rect x="560" y="456" width="8" height="2" fill="#acbade"/><rect x="500" y="448" width="4" height="2" fill="#bcf0ff"/><rect x="576" y="432" width="8" height="2" fill="#cbc6e9"/><rect x="572" y="432" width="4" height="2" fill="#b2bad8"/><rect x="492" y="452" width="8" height="2" fill="#a4cbe4"/><rect x="500" y="456" width="4" height="2" fill="#a2c8e1"/><rect x="584" y="448" width="8" height="2" fill="#aabddd"/><rect x="540" y="448" width="4" height="2" fill="#9bcedc"/><rect x="844" y="460" width="8" height="2" fill="#9ec1d5"/><rect x="560" y="432" width="4" height="2" fill="#b2bad8"/></g><g class="shim shim-1"><rect x="548" y="448" width="4" height="2" fill="#9accdc"/><rect x="948" y="444" width="8" height="2" fill="#99b4ca"/><rect x="576" y="456" width="4" height="2" fill="#bec7ec"/><rect x="432" y="460" width="8" height="2" fill="#b1f3fe"/><rect x="576" y="448" width="4" height="2" fill="#abbedd"/><rect x="848" y="460" width="8" height="2" fill="#9dc1d5"/><rect x="680" y="460" width="4" height="2" fill="#9bbed5"/><rect x="524" y="452" width="8" height="2" fill="#a7e4f0"/><rect x="564" y="456" width="4" height="2" fill="#acbce0"/><rect x="500" y="452" width="8" height="2" fill="#a4cbe0"/><rect x="580" y="432" width="4" height="2" fill="#ccc7eb"/><rect x="588" y="456" width="8" height="2" fill="#c7c5ed"/><rect x="496" y="452" width="4" height="2" fill="#a6cce3"/><rect x="548" y="452" width="8" height="2" fill="#abb8d9"/><rect x="588" y="448" width="4" height="2" fill="#c5c4ec"/><rect x="664" y="456" width="8" height="2" fill="#9ab9d1"/><rect x="848" y="460" width="4" height="2" fill="#9dc1d5"/><rect x="596" y="456" width="8" height="2" fill="#afbadf"/></g><g class="shim shim-2"><rect x="952" y="444" width="4" height="2" fill="#99b5ca"/><rect x="520" y="428" width="8" height="2" fill="#a2deea"/><rect x="436" y="460" width="4" height="2" fill="#b3f2ff"/><rect x="544" y="436" width="8" height="2" fill="#b6eef4"/><rect x="852" y="460" width="4" height="2" fill="#99bace"/><rect x="432" y="456" width="8" height="2" fill="#98c7d8"/><rect x="528" y="452" width="4" height="2" fill="#a6e5ee"/><rect x="580" y="432" width="8" height="2" fill="#ccc7eb"/><rect x="504" y="452" width="4" height="2" fill="#bdebfb"/><rect x="548" y="424" width="8" height="2" fill="#9fd7e4"/><rect x="592" y="456" width="4" height="2" fill="#c8c3ed"/><rect x="944" y="456" width="8" height="2" fill="#99b4c9"/><rect x="552" y="452" width="4" height="2" fill="#acb7d9"/><rect x="528" y="428" width="8" height="2" fill="#a4deea"/><rect x="668" y="456" width="4" height="2" fill="#9bb9d2"/><rect x="544" y="456" width="8" height="2" fill="#99c6d9"/><rect x="600" y="456" width="4" height="2" fill="#a9bcdd"/><rect x="508" y="436" width="8" height="2" fill="#afd3eb"/></g><g class="shim shim-3"><rect x="524" y="428" width="4" height="2" fill="#a2deea"/><rect x="584" y="460" width="8" height="2" fill="#c1c4ea"/><rect x="548" y="436" width="4" height="2" fill="#b4edf5"/><rect x="512" y="432" width="8" height="2" fill="#aed7e5"/><rect x="436" y="456" width="4" height="2" fill="#99c5d8"/><rect x="940" y="456" width="8" height="2" fill="#99b4cb"/><rect x="584" y="432" width="4" height="2" fill="#b2bbdf"/><rect x="504" y="424" width="8" height="2" fill="#afdeee"/><rect x="552" y="424" width="4" height="2" fill="#9dd7e1"/><rect x="496" y="448" width="8" height="2" fill="#bff1fb"/><rect x="948" y="456" width="4" height="2" fill="#99b5ca"/><rect x="568" y="432" width="8" height="2" fill="#b4bad9"/><rect x="532" y="428" width="4" height="2" fill="#a4dfea"/><rect x="496" y="456" width="8" height="2" fill="#a1c7df"/><rect x="548" y="456" width="4" height="2" fill="#99c8d9"/><rect x="536" y="448" width="8" height="2" fill="#c4c5ea"/><rect x="512" y="436" width="4" height="2" fill="#b3eef2"/><rect x="556" y="432" width="8" height="2" fill="#9ad7dc"/></g></g>
+    <image class="neon neon-0" href="fx/neon-0.png" x="160" y="246" width="22" height="28"/>
+    <image class="neon neon-1" href="fx/neon-1.png" x="514" y="254" width="28" height="68"/>
+    <image class="neon neon-2" href="fx/neon-2.png" x="564" y="256" width="28" height="66"/>
+    <image class="neon neon-3" href="fx/neon-3.png" x="666" y="260" width="30" height="62"/>
+
+
+    <!-- Franky: footwork dance, 16 half-beats / 4s -->
+    <g class="fk-al"><image href="characters/franky/arm-left.png" x="160" y="268" width="68" height="184"/></g>
+    <g class="fk-ar"><image href="characters/franky/arm-right.png" x="284" y="268" width="68" height="112"/></g>
+    <g class="fk-l1"><image href="characters/franky/leg-left.png" x="216" y="376" width="44" height="132"/></g>
+    <g class="fk-l2"><image href="characters/franky/leg-right.png" x="256" y="376" width="36" height="132"/></g>
+    <g class="fk-t"><image href="characters/franky/torso.png" x="204" y="212" width="100" height="204"/></g>
+
+    <!-- Zoro: Three Sword Style slash, 6 frames every 6.5s -->
+    <svg x="398" y="298" width="148" height="216" viewBox="0 0 148 216" overflow="hidden"><image class="px zoro-run" href="characters/zoro.png" width="6364" height="216"/></svg>
+
+    <!-- Luffy Gear 5 boing: 14 frames at 12fps (squat, rubber legs, star kicks, hat pop, ground rings) -->
+    <svg x="459" y="184" width="176" height="330" viewBox="0 0 176 330" overflow="hidden"><image class="px luffy-run" href="characters/luffy.png" width="4224" height="330"/></svg>
+
+    <g clip-path="url(#floor-clip)" class="crisp">
+      <rect x="0" y="524" width="1004" height="2" fill="#bae6fd" fill-opacity="0.26"/>
+      <rect x="0" y="514" width="260" height="40" fill="url(#grid-sweep)" class="scan-bar"/>
+    </g>
+
+    <rect x="0" y="0" width="1004" height="554" fill="url(#edge-vignette)" pointer-events="none"/>
+    <rect x="2" y="2" width="1000" height="550" rx="14" ry="14" fill="none" stroke="url(#rim-sheen)" stroke-width="1.5" pointer-events="none"/>
+  </g>
+
+  <rect x="1" y="1" width="1002" height="552" rx="15" ry="15" fill="none" stroke="#1e293b" stroke-width="2"/>
+</svg>
