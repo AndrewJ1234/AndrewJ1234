@@ -208,8 +208,8 @@
         100% { transform: translateY(0px)   scale(1.24, 0.76); }
       }
       @keyframes boing-shadow {
-        0%, 95%, 100% { transform: scale(1.25, 1.2); opacity: 0.9; animation-timing-function: cubic-bezier(.15, .6, .35, 1); }
-        50%           { transform: scale(0.45, 0.6); opacity: 0.3; animation-timing-function: cubic-bezier(.65, 0, .85, .4); }
+        0%, 95%, 100% { transform: scale(1.25, 1.2); opacity: 0.9; }
+        10%, 88%      { transform: scale(0.6, 0.7);  opacity: 0; }
       }
 
       @keyframes twinkle    { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.20; } }
