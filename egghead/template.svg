@@ -496,11 +496,11 @@
 
 
     <!-- Franky: footwork dance, 16 half-beats / 4s -->
-    <g class="fk-al"><image href="characters/franky/arm-left.png" x="160" y="268" width="68" height="184"/></g>
-    <g class="fk-ar"><image href="characters/franky/arm-right.png" x="284" y="268" width="68" height="112"/></g>
-    <g class="fk-l1"><image href="characters/franky/leg-left.png" x="216" y="376" width="44" height="132"/></g>
-    <g class="fk-l2"><image href="characters/franky/leg-right.png" x="256" y="376" width="36" height="132"/></g>
-    <g class="fk-t"><image href="characters/franky/torso.png" x="204" y="212" width="100" height="204"/></g>
+    <g class="fk-al"><image href="characters/franky/arm-left.png" x="162" y="270" width="68" height="184"/></g>
+    <g class="fk-ar"><image href="characters/franky/arm-right.png" x="285" y="271" width="68" height="110"/></g>
+    <g class="fk-l1"><image href="characters/franky/leg-left.png" x="214" y="377" width="48" height="132"/></g>
+    <g class="fk-l2"><image href="characters/franky/leg-right.png" x="255" y="377" width="39" height="132"/></g>
+    <g class="fk-t"><image href="characters/franky/torso.png" x="206" y="213" width="99" height="203"/></g>
 
     <!-- Zoro: Three Sword Style slash, 6 frames every 6.5s -->
     <svg x="398" y="298" width="148" height="216" viewBox="0 0 148 216" overflow="hidden"><image class="px zoro-run" href="characters/zoro.png" width="6364" height="216"/></svg>
