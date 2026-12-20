@@ -186,16 +186,6 @@
         0%   { transform: translateX(-110px); }
         100% { transform: translateX(1080px); }
       }
-    @keyframes fk-t { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 4px); } 12.5% { transform: translate(-4px, 0px); } 18.75% { transform: translate(0px, 4px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 4px); } 37.5% { transform: translate(4px, 0px); } 43.75% { transform: translate(0px, 4px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(-4px, -8px); } 68.75% { transform: translate(0px, 0px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(4px, 0px); } 87.5% { transform: translate(4px, -8px); } 93.75% { transform: translate(0px, 0px); } }
-@keyframes fk-al { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 0px); } 12.5% { transform: translate(-4px, -8px); } 18.75% { transform: translate(0px, 0px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 4px); } 37.5% { transform: translate(4px, 0px); } 43.75% { transform: translate(0px, 4px); } 50% { transform: translate(0px, -16px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(-4px, -16px); } 68.75% { transform: translate(0px, 0px); } 75% { transform: translate(0px, -16px); } 81.25% { transform: translate(4px, 0px); } 87.5% { transform: translate(4px, -16px); } 93.75% { transform: translate(0px, 0px); } }
-@keyframes fk-ar { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 4px); } 12.5% { transform: translate(-4px, 0px); } 18.75% { transform: translate(0px, 4px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 0px); } 37.5% { transform: translate(4px, -8px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, -8px); } 62.5% { transform: translate(-4px, -8px); } 68.75% { transform: translate(0px, -8px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(4px, -8px); } 87.5% { transform: translate(4px, -8px); } 93.75% { transform: translate(0px, -8px); } }
-@keyframes fk-l1 { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(0px, -8px); } 12.5% { transform: translate(0px, 0px); } 18.75% { transform: translate(0px, 0px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(0px, 0px); } 37.5% { transform: translate(0px, 0px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(0px, -8px); } 68.75% { transform: translate(-4px, 0px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(-4px, 0px); } 87.5% { transform: translate(0px, -8px); } 93.75% { transform: translate(-4px, 0px); } }
-@keyframes fk-l2 { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(0px, 0px); } 12.5% { transform: translate(0px, 0px); } 18.75% { transform: translate(0px, -8px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(0px, -8px); } 37.5% { transform: translate(0px, 0px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, 0px); } 56.25% { transform: translate(4px, -8px); } 62.5% { transform: translate(0px, 0px); } 68.75% { transform: translate(4px, -8px); } 75% { transform: translate(0px, 0px); } 81.25% { transform: translate(4px, -8px); } 87.5% { transform: translate(0px, 0px); } 93.75% { transform: translate(4px, -8px); } }
-.fk-t { animation: fk-t 4s step-end infinite; }
-.fk-al { animation: fk-al 4s step-end infinite; }
-.fk-ar { animation: fk-ar 4s step-end infinite; }
-.fk-l1 { animation: fk-l1 4s step-end infinite; }
-.fk-l2 { animation: fk-l2 4s step-end infinite; }
       @keyframes drift-mid {
         0%   { transform: translateX(-140px); }
         100% { transform: translateX(1100px); }
@@ -340,22 +330,101 @@
       }
       .palm-l      { animation: palm-sway 10.80s steps(1, end) infinite; }
       .palm-r      { animation: palm-sway 10.80s steps(1, end) -4.91s infinite; }
-@keyframes zoro-frames {
-        0.000% { transform: translate(-0px, -0px); }
-        44.444% { transform: translate(-248px, -0px); }
-        46.296% { transform: translate(-496px, -0px); }
-        48.148% { transform: translate(-744px, -0px); }
-        50.000% { transform: translate(-992px, -0px); }
-        53.704% { transform: translate(-1240px, -0px); }
-        57.407% { transform: translate(-1488px, -0px); }
-        87.037% { transform: translate(-1240px, -0px); }
-        90.741% { transform: translate(-992px, -0px); }
-        94.444% { transform: translate(-744px, -0px); }
-        96.296% { transform: translate(-496px, -0px); }
-        98.148% { transform: translate(-248px, -0px); }
-        100% { transform: translate(-248px, -0px); }
+      @keyframes zoro-slash {
+        0.000% { transform: translateX(-0px); }
+        1.099% { transform: translateX(-0px); }
+        2.198% { transform: translateX(-0px); }
+        3.297% { transform: translateX(-0px); }
+        4.396% { transform: translateX(-0px); }
+        5.495% { transform: translateX(-0px); }
+        6.593% { transform: translateX(-0px); }
+        7.692% { transform: translateX(-0px); }
+        8.791% { transform: translateX(-0px); }
+        9.890% { transform: translateX(-0px); }
+        10.989% { transform: translateX(-0px); }
+        12.088% { transform: translateX(-0px); }
+        13.187% { transform: translateX(-0px); }
+        14.286% { transform: translateX(-0px); }
+        15.385% { transform: translateX(-0px); }
+        16.484% { transform: translateX(-0px); }
+        17.582% { transform: translateX(-0px); }
+        18.681% { transform: translateX(-0px); }
+        19.780% { transform: translateX(-0px); }
+        20.879% { transform: translateX(-0px); }
+        21.978% { transform: translateX(-0px); }
+        23.077% { transform: translateX(-0px); }
+        24.176% { transform: translateX(-0px); }
+        25.275% { transform: translateX(-0px); }
+        26.374% { transform: translateX(-0px); }
+        27.473% { transform: translateX(-0px); }
+        28.571% { transform: translateX(-0px); }
+        29.670% { transform: translateX(-0px); }
+        30.769% { transform: translateX(-0px); }
+        31.868% { transform: translateX(-0px); }
+        32.967% { transform: translateX(-0px); }
+        34.066% { transform: translateX(-0px); }
+        35.165% { transform: translateX(-0px); }
+        36.264% { transform: translateX(-0px); }
+        37.363% { transform: translateX(-0px); }
+        38.462% { transform: translateX(-0px); }
+        39.560% { transform: translateX(-148px); }
+        40.659% { transform: translateX(-296px); }
+        41.758% { transform: translateX(-444px); }
+        42.857% { transform: translateX(-592px); }
+        43.956% { transform: translateX(-740px); }
+        45.055% { transform: translateX(-888px); }
+        46.154% { transform: translateX(-1036px); }
+        47.253% { transform: translateX(-1184px); }
+        48.352% { transform: translateX(-1332px); }
+        49.451% { transform: translateX(-1480px); }
+        50.549% { transform: translateX(-1628px); }
+        51.648% { transform: translateX(-1776px); }
+        52.747% { transform: translateX(-1776px); }
+        53.846% { transform: translateX(-1776px); }
+        54.945% { transform: translateX(-1776px); }
+        56.044% { transform: translateX(-1924px); }
+        57.143% { transform: translateX(-2072px); }
+        58.242% { transform: translateX(-2220px); }
+        59.341% { transform: translateX(-2368px); }
+        60.440% { transform: translateX(-2516px); }
+        61.538% { transform: translateX(-2664px); }
+        62.637% { transform: translateX(-2812px); }
+        63.736% { transform: translateX(-2960px); }
+        64.835% { transform: translateX(-3108px); }
+        65.934% { transform: translateX(-3256px); }
+        67.033% { transform: translateX(-3404px); }
+        68.132% { transform: translateX(-3256px); }
+        69.231% { transform: translateX(-3108px); }
+        70.330% { transform: translateX(-3552px); }
+        71.429% { transform: translateX(-3700px); }
+        72.527% { transform: translateX(-3848px); }
+        73.626% { transform: translateX(-3996px); }
+        74.725% { transform: translateX(-4144px); }
+        75.824% { transform: translateX(-4292px); }
+        76.923% { transform: translateX(-4292px); }
+        78.022% { transform: translateX(-4440px); }
+        79.121% { transform: translateX(-4588px); }
+        80.220% { transform: translateX(-4736px); }
+        81.319% { transform: translateX(-4884px); }
+        82.418% { transform: translateX(-4884px); }
+        83.516% { transform: translateX(-5032px); }
+        84.615% { transform: translateX(-5180px); }
+        85.714% { transform: translateX(-5328px); }
+        86.813% { transform: translateX(-2220px); }
+        87.912% { transform: translateX(-5476px); }
+        89.011% { transform: translateX(-5624px); }
+        90.110% { transform: translateX(-5772px); }
+        91.209% { transform: translateX(-5920px); }
+        92.308% { transform: translateX(-6068px); }
+        93.407% { transform: translateX(-888px); }
+        94.505% { transform: translateX(-6216px); }
+        95.604% { transform: translateX(-444px); }
+        96.703% { transform: translateX(-296px); }
+        97.802% { transform: translateX(-148px); }
+        98.901% { transform: translateX(-0px); }
+        100% { transform: translateX(-0px); }
       }
-      .zoro-run { animation: zoro-frames 4.5000s steps(1, end) infinite; }
+      .zoro-run    { animation: zoro-slash 7.583s steps(1, end) -3s infinite; }
       @keyframes shim  { 0% { opacity: 1; } 25%, 100% { opacity: 0; } }
       .shim        { opacity: 0; animation: shim 1s steps(1, end) infinite; }
       .shim-1      { animation-delay: -0.75s; }
@@ -369,25 +438,22 @@
       .neon-1      { animation-duration: 6.2s; animation-delay: -2.1s; }
       .neon-2      { animation-duration: 4.4s; animation-delay: -3.3s; }
       .neon-3      { animation-duration: 7.1s; animation-delay: -0.8s; }
-@keyframes chopper-frames {
-        0.000% { transform: translate(-0px, -0px); }
-        12.500% { transform: translate(-192px, -0px); }
-        25.000% { transform: translate(-0px, -0px); }
-        37.500% { transform: translate(-192px, -0px); }
-        50.000% { transform: translate(-0px, -0px); }
-        62.500% { transform: translate(-384px, -0px); }
-        66.667% { transform: translate(-192px, -0px); }
-        75.000% { transform: translate(-0px, -0px); }
-        87.500% { transform: translate(-192px, -0px); }
-        100% { transform: translate(-192px, -0px); }
-      }
-      .chopper-run { animation: chopper-frames 4.0000s steps(1, end) infinite; }
 
       @media (prefers-reduced-motion: reduce) {
         .cloud-1, .cloud-2, .drone-1,
-        .luffy-run, .palm-l, .palm-r, .shim, .neon, .zoro-run, .fk-t, .fk-al, .fk-ar, .fk-l1, .fk-l2, .chopper-run,
+        .luffy-run, .palm-l, .palm-r, .shim, .neon, .zoro-run, .fk-t, .fk-al, .fk-ar, .fk-l1, .fk-l2,
         .dome-glow, .twinkle-a, .twinkle-b, .scan-bar { animation: none !important; }
       }
+    @keyframes fk-t { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 4px); } 12.5% { transform: translate(-4px, 0px); } 18.75% { transform: translate(0px, 4px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 4px); } 37.5% { transform: translate(4px, 0px); } 43.75% { transform: translate(0px, 4px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(-4px, -8px); } 68.75% { transform: translate(0px, 0px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(4px, 0px); } 87.5% { transform: translate(4px, -8px); } 93.75% { transform: translate(0px, 0px); } }
+@keyframes fk-al { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 0px); } 12.5% { transform: translate(-4px, -8px); } 18.75% { transform: translate(0px, 0px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 4px); } 37.5% { transform: translate(4px, 0px); } 43.75% { transform: translate(0px, 4px); } 50% { transform: translate(0px, -16px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(-4px, -16px); } 68.75% { transform: translate(0px, 0px); } 75% { transform: translate(0px, -16px); } 81.25% { transform: translate(4px, 0px); } 87.5% { transform: translate(4px, -16px); } 93.75% { transform: translate(0px, 0px); } }
+@keyframes fk-ar { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(-4px, 4px); } 12.5% { transform: translate(-4px, 0px); } 18.75% { transform: translate(0px, 4px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(4px, 0px); } 37.5% { transform: translate(4px, -8px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, -8px); } 62.5% { transform: translate(-4px, -8px); } 68.75% { transform: translate(0px, -8px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(4px, -8px); } 87.5% { transform: translate(4px, -8px); } 93.75% { transform: translate(0px, -8px); } }
+@keyframes fk-l1 { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(0px, -8px); } 12.5% { transform: translate(0px, 0px); } 18.75% { transform: translate(0px, 0px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(0px, 0px); } 37.5% { transform: translate(0px, 0px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, -8px); } 56.25% { transform: translate(-4px, 0px); } 62.5% { transform: translate(0px, -8px); } 68.75% { transform: translate(-4px, 0px); } 75% { transform: translate(0px, -8px); } 81.25% { transform: translate(-4px, 0px); } 87.5% { transform: translate(0px, -8px); } 93.75% { transform: translate(-4px, 0px); } }
+@keyframes fk-l2 { 0% { transform: translate(0px, 0px); } 6.25% { transform: translate(0px, 0px); } 12.5% { transform: translate(0px, 0px); } 18.75% { transform: translate(0px, -8px); } 25% { transform: translate(0px, 0px); } 31.25% { transform: translate(0px, -8px); } 37.5% { transform: translate(0px, 0px); } 43.75% { transform: translate(0px, 0px); } 50% { transform: translate(0px, 0px); } 56.25% { transform: translate(4px, -8px); } 62.5% { transform: translate(0px, 0px); } 68.75% { transform: translate(4px, -8px); } 75% { transform: translate(0px, 0px); } 81.25% { transform: translate(4px, -8px); } 87.5% { transform: translate(0px, 0px); } 93.75% { transform: translate(4px, -8px); } }
+.fk-t { animation: fk-t 4s step-end infinite; }
+.fk-al { animation: fk-al 4s step-end infinite; }
+.fk-ar { animation: fk-ar 4s step-end infinite; }
+.fk-l1 { animation: fk-l1 4s step-end infinite; }
+.fk-l2 { animation: fk-l2 4s step-end infinite; }
 </style>
   </defs>
 
@@ -409,13 +475,13 @@
       <use href="#sparkle" x="218" y="82"/>
       <use href="#sparkle" x="766" y="76"/>
     </g>
-    <!-- Chopper: Rumble Ball forms at real size (Brain, Walk, Heavy, Guard, Horn, Arm), behind the crew -->
-    <image class="px" href="characters/brook.png" x="41" y="0" width="1004" height="554"/>
-<image class="px" href="characters/robin.png" x="59" y="0" width="1004" height="554"/>
-<image class="px" href="characters/usopp.png" x="89" y="0" width="1004" height="554"/>
-<image class="px" href="characters/sanji.png" x="127" y="0" width="1004" height="554"/>
-<image class="px" href="characters/nami.png" x="104" y="0" width="1004" height="554"/>
-<image class="px" href="characters/jinbe.png" x="-24" y="0" width="1004" height="554"/>
+    <image class="px" href="characters/brook.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/robin.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/usopp.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/sanji.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/nami.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/jinbe.png" x="0" y="0" width="1004" height="554"/>
+<image class="px" href="characters/chopper.png" x="0" y="0" width="1004" height="554"/>
 
     <!-- Palms: 5 lean frames played in a noise-like order (crown leans up to 6px, trunk bends in 2px steps) -->
     <svg x="-4" y="140" width="177" height="130" viewBox="0 0 177 130" overflow="hidden"><image class="px palm-l" href="fx/palm-left.png" width="885" height="130"/></svg>
@@ -429,19 +495,18 @@
     <image class="neon neon-3" href="fx/neon-3.png" x="666" y="260" width="30" height="62"/>
 
 
-    <!-- Franky: Jamal-style footwork, 90 frames at 12fps -->
+    <!-- Franky: footwork dance, 16 half-beats / 4s -->
     <g class="fk-al"><image href="characters/franky/arm-left.png" x="160" y="268" width="68" height="184"/></g>
     <g class="fk-ar"><image href="characters/franky/arm-right.png" x="284" y="268" width="68" height="112"/></g>
     <g class="fk-l1"><image href="characters/franky/leg-left.png" x="216" y="376" width="44" height="132"/></g>
     <g class="fk-l2"><image href="characters/franky/leg-right.png" x="256" y="376" width="36" height="132"/></g>
     <g class="fk-t"><image href="characters/franky/torso.png" x="204" y="212" width="100" height="204"/></g>
-    <svg x="319" y="313" width="192" height="192" viewBox="0 0 192 192" overflow="hidden"><image class="px chopper-run" href="characters/chopper.png" width="576" height="192"/></svg>
 
     <!-- Zoro: Three Sword Style slash, 6 frames every 6.5s -->
-    <svg x="438" y="309" width="248" height="216" viewBox="0 0 248 216" overflow="hidden"><image class="px zoro-run" href="characters/zoro.png" width="1736" height="216"/></svg>
+    <svg x="398" y="298" width="148" height="216" viewBox="0 0 148 216" overflow="hidden"><image class="px zoro-run" href="characters/zoro.png" width="6364" height="216"/></svg>
 
     <!-- Luffy Gear 5 boing: 14 frames at 12fps (squat, rubber legs, star kicks, hat pop, ground rings) -->
-    <svg x="603" y="184" width="176" height="330" viewBox="0 0 176 330" overflow="hidden"><image class="px luffy-run" href="characters/luffy.png" width="4224" height="330"/></svg>
+    <svg x="459" y="184" width="176" height="330" viewBox="0 0 176 330" overflow="hidden"><image class="px luffy-run" href="characters/luffy.png" width="4224" height="330"/></svg>
 
     <g clip-path="url(#floor-clip)" class="crisp">
       <rect x="0" y="524" width="1004" height="2" fill="#bae6fd" fill-opacity="0.26"/>
