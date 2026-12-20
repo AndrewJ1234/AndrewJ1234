@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./egghead-crew.svg?v=5" alt="Straw Hat Crew on Egghead Island" width="100%" />
+  <img src="./egghead-crew.svg?v=6" alt="Straw Hat Crew on Egghead Island" width="100%" />
 </p>
 
 <div align="center">
